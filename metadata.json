@@ -1,0 +1,6 @@
+{
+  "name": "Vanguard Performance Coaching",
+  "description": "High-converting personal training, strength and conditioning, body transformation coaching, and interactive metabolic assessment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
