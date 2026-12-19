@@ -1,7 +1,25 @@
 {
-  "name": "react-example",
+  "name": "vanguard-performance-coaching",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "Modern, motion-animated personal training and strength coaching web application featuring an interactive Tabata/Interval Timer, scroll progress bar, 3D-tilt program cards, and BMI baseline calculator.",
+  "author": {
+    "name": "Eng Mohamed Alhady",
+    "url": "https://mohamedalhady.com"
+  },
+  "homepage": "https://mohamedalhady.com",
+  "license": "MIT",
+  "keywords": [
+    "fitness",
+    "personal-trainer",
+    "react",
+    "typescript",
+    "tailwindcss",
+    "framer-motion",
+    "tabata-timer",
+    "bmi-calculator",
+    "vite"
+  ],
   "type": "module",
   "scripts": {
     "dev": "vite --port=3000 --host=0.0.0.0",

@@ -9,13 +9,6 @@ import {
 } from 'lucide-react';
 import { TRAINING_PROGRAMS } from '../data/coachingData';
 
-export interface AssessmentProfile {
-  bmi: number;
-  category: string;
-  goal: string;
-  recommendedProgramId: string;
-}
-
 interface BmiAssessmentSectionProps {
   onApplyProfileToModal: (programId: string) => void;
 }
